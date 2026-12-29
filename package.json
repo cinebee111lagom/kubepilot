@@ -1,0 +1,26 @@
+{
+  "name": "clientgo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node smoke.cjs",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.66.1",
+    "diff": "^9.0.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^6.4.6",
+    "yaml": "^2.9.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

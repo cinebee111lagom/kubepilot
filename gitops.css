@@ -1,0 +1,136 @@
+.git {
+  margin-top: 20px;
+}
+.gitTools,
+.gitTabs {
+  margin-bottom: 18px;
+}
+.appGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(295px, 100%), 1fr));
+  gap: 18px;
+}
+.appGrid:empty:after {
+  content: "没有符合条件的应用";
+  padding: 40px;
+  text-align: center;
+  color: #789;
+}
+.appBox {
+  display: grid;
+  width: 100%;
+  text-align: left;
+  gap: 17px;
+  color: #52627a;
+}
+.appBox:hover {
+  background: white;
+  border-color: #81a8ff;
+  box-shadow: 0 5px 20px #295ec512;
+}
+.appBox h3 {
+  color: #1e2b43;
+}
+.commit {
+  border-top: 1px solid #edf0f5;
+  padding-top: 14px;
+  font-family: monospace;
+}
+.bad {
+  color: #d34251;
+  background: #fff0f2;
+}
+.gitHead {
+  margin: 14px 0;
+}
+.gitHead h2 {
+  margin: 0;
+}
+.gitHead code {
+  padding: 4px;
+  background: #edf3fb;
+}
+.git .primary:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.git .primary:hover {
+  background: #2053d5;
+  color: white;
+}
+.tree {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  min-width: 850px;
+  background: radial-gradient(#dce4f1 1px, transparent 1px) 0 0/15px 15px
+    #f8fafd;
+  padding: 26px 16px;
+}
+.tree button {
+  position: relative;
+  border: 1px solid #dfe6f1;
+  width: 100%;
+  height: 68px;
+  margin: 16px 0;
+  text-align: left;
+  background: white;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.tree .active {
+  border-color: #326afa;
+  background: #eef4ff;
+}
+.tree > div + div button:before,
+.tree > div:not(:last-child) button:first-child:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 17px;
+  height: 1px;
+  background: #9bb1cf;
+  left: -17px;
+}
+.tree > div:not(:last-child) button:first-child:after {
+  left: 100%;
+}
+.tree > div:nth-child(even) {
+  position: relative;
+}
+.tree > div:nth-child(even):before {
+  content: "";
+  position: absolute;
+  left: -17px;
+  top: 50px;
+  height: 168px;
+  border-left: 1px solid #9bb1cf;
+}
+.git pre {
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+  border-radius: 8px;
+}
+.diff {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 10px;
+}
+.diff pre {
+  background: #fff1f0;
+  color: #a82b31;
+}
+.diff div + div pre {
+  background: #e2faee;
+  color: #136944;
+}
+.gitModal {
+  display: grid;
+  place-items: center;
+}
+.gitModal .panel {
+  max-width: 95vw;
+}
+.git p {
+  overflow-wrap: anywhere;
+}

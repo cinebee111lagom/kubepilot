@@ -1,0 +1,450 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f5f7fb;
+  color: #19263c;
+  font:
+    14px Arial,
+    "Microsoft YaHei",
+    sans-serif;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  background: white;
+  border: 1px solid #dee4ed;
+  border-radius: 7px;
+  padding: 8px 12px;
+}
+button,
+select,
+tr {
+  cursor: pointer;
+}
+button,
+section,
+header,
+nav strong,
+.select,
+mark {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+button {
+  border: none;
+  background: transparent;
+  padding: 6px;
+}
+button:hover,
+tr:hover {
+  background: #f3f7ff;
+  color: #2464ef;
+}
+button svg {
+  width: 18px;
+  height: 18px;
+}
+nav,
+header,
+.panel,
+.card {
+  background: white;
+  border: 1px solid #e6eaf1;
+}
+nav {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 214px;
+  padding: 0 14px;
+  overflow: auto;
+  z-index: 2;
+}
+nav strong {
+  height: 68px;
+  padding-left: 8px;
+  font-size: 22px;
+  letter-spacing: -0.7px;
+}
+.logo {
+  position: absolute;
+  left: 30px;
+}
+nav label,
+.version {
+  display: block;
+  margin: 25px 14px 10px;
+  color: #8996aa;
+  font-size: 12px;
+}
+nav button {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 3px 0;
+  color: #506078;
+  gap: 13px;
+}
+.active {
+  color: #2664ed;
+  background: #eaf1ff;
+  font-weight: bold;
+}
+nav b {
+  margin-left: auto;
+  color: #ea5259;
+  background: #ffeff0;
+  padding: 2px 7px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+main {
+  margin-left: 214px;
+}
+.closed nav {
+  display: none;
+}
+.closed main {
+  margin: 0;
+}
+header {
+  height: 64px;
+  padding: 0 28px;
+  gap: 14px;
+  border-width: 0 0 1px;
+}
+header span,
+small,
+p,
+th {
+  color: #718096;
+}
+em {
+  flex: 1;
+}
+mark {
+  display: inline-flex;
+  color: #3163cb;
+  background: #eef4ff;
+  border-radius: 5px;
+  padding: 5px 9px;
+  font-size: 12px;
+  gap: 5px;
+}
+header button {
+  position: relative;
+}
+i {
+  position: absolute;
+  right: 5px;
+  top: 4px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ff5656;
+}
+.avatar {
+  background: #306afa;
+  color: white;
+  border-radius: 50%;
+  padding: 8px 11px;
+}
+article {
+  padding: 24px 28px;
+  max-width: 1660px;
+  margin: auto;
+}
+h1,
+h3 {
+  margin: 0;
+}
+h1 {
+  font-size: 24px;
+}
+h3 {
+  font-size: 16px;
+}
+.refresh,
+.select {
+  border: 1px solid #dbe2ec;
+  background: white;
+  border-radius: 7px;
+  padding: 8px 13px;
+  height: 37px;
+}
+.select select {
+  padding: 0;
+  border: none;
+}
+.refresh svg {
+  animation: spin 0.6s;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.cards,
+.charts {
+  display: grid;
+  gap: 18px;
+  margin: 20px 0;
+  grid-template-columns: repeat(4, 1fr);
+}
+.panel,
+.card {
+  border-radius: 12px;
+  padding: 20px;
+  min-width: 0;
+  box-shadow: 0 2px 4px #1f395004;
+}
+.card {
+  position: relative;
+}
+.card section {
+  color: #53627b;
+}
+.card svg:first-child:not(.mini svg) {
+  color: var(--c);
+  padding: 7px;
+  background: color-mix(in srgb, var(--c) 10%, white);
+  width: 33px;
+  height: 33px;
+  border-radius: 9px;
+}
+.card strong,
+.ring strong {
+  font-size: 30px;
+  display: block;
+  margin: 11px 0 7px;
+}
+.mini {
+  position: absolute;
+  right: 7%;
+  bottom: 24px;
+  width: 41%;
+  height: 47px;
+}
+.mini svg,
+.chart svg {
+  width: 100%;
+  height: 100%;
+}
+.charts {
+  grid-template-columns: 1.65fr 1fr;
+}
+.panel select {
+  font-size: 13px;
+  padding: 6px;
+}
+.panel p {
+  font-size: 13px;
+}
+u {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #326afa;
+  margin-right: 7px;
+}
+.chart {
+  margin: 23px 10px 32px 42px;
+  height: 178px;
+  position: relative;
+}
+.chart small {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 0;
+  border-top: 1px dashed #e4e9f2;
+  text-indent: -40px;
+  line-height: 0;
+  pointer-events: none;
+}
+.chart svg {
+  position: relative;
+}
+.chart footer {
+  display: flex;
+  justify-content: space-between;
+  color: #8290a6;
+  font-size: 12px;
+  margin-top: 10px;
+}
+.chart aside {
+  position: absolute;
+  top: 0;
+  background: #172744dd;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  pointer-events: none;
+}
+.distribution {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 246px;
+  gap: 5%;
+}
+.ring {
+  width: 51%;
+  max-width: 205px;
+  aspect-ratio: 1;
+  position: relative;
+  display: grid;
+  place-content: center;
+  text-align: center;
+}
+.ring svg {
+  position: absolute;
+  width: 100%;
+  transform: rotate(-90deg);
+}
+.distribution > div + div {
+  flex: 1;
+}
+.distribution button {
+  width: 100%;
+  padding: 12px 0;
+  gap: 4px;
+  font-size: 13px;
+}
+.table {
+  padding: 0;
+  overflow: hidden;
+}
+.table section {
+  padding: 15px 20px;
+}
+.link {
+  color: #2866ec;
+}
+.link svg {
+  width: 16px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 13px;
+  color: #45546b;
+}
+th,
+td {
+  padding: 13px 19px;
+  border-top: 1px solid #edf0f5;
+}
+th {
+  background: #f8fafd;
+  font-weight: 500;
+}
+.ok {
+  background: #e9faf3;
+  color: #09966e;
+}
+.warn {
+  background: #fff5e5;
+  color: #ce7908;
+}
+mark svg {
+  width: 14px;
+  height: 14px;
+}
+.shade {
+  position: fixed;
+  inset: 0;
+  background: #13224055;
+  z-index: 5;
+}
+.drawer {
+  margin-left: auto;
+  background: white;
+  width: min(460px, 100%);
+  height: 100%;
+  padding: 30px;
+  overflow: auto;
+}
+.drawer p,
+center {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+.drawer strong {
+  color: #243451;
+}
+pre {
+  background: #172439;
+  color: white;
+  padding: 20px;
+  white-space: pre-wrap;
+}
+.primary {
+  background: #326afa;
+  color: white;
+  display: inline-block;
+  margin: 15px 5px;
+  padding: 9px 14px;
+}
+@media (max-width: 1150px) {
+  .charts {
+    grid-template-columns: 1.35fr 1fr;
+  }
+  .mini {
+    width: 32%;
+  }
+  .card {
+    padding: 14px;
+  }
+  article {
+    padding: 18px;
+  }
+  .cards,
+  .charts {
+    gap: 10px;
+  }
+}
+@media (max-width: 900px) {
+  main {
+    margin: 0;
+  }
+  nav {
+    top: 64px;
+  }
+  .charts {
+    grid-template-columns: 1fr;
+  }
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  section {
+    flex-wrap: wrap;
+  }
+  header {
+    padding: 0 10px;
+    gap: 6px;
+  }
+  header span,
+  header > svg,
+  .mini {
+    display: none;
+  }
+  h1 {
+    font-size: 18px;
+  }
+  .refresh {
+    font-size: 0;
+    gap: 0;
+  }
+  .card strong {
+    font-size: 24px;
+  }
+  article {
+    padding: 12px;
+  }
+}

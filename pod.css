@@ -1,0 +1,92 @@
+.drawer.podPanel {
+  width: min(880px, 100%);
+  padding: 24px;
+}
+.podPanel > p {
+  display: inline-block;
+  padding: 6px 16px 6px 0;
+  border: 0;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+.ptBar {
+  flex-wrap: wrap;
+  margin: 12px 0;
+  gap: 6px;
+}
+.ptBar button {
+  margin: 0;
+  padding: 8px;
+}
+.ptBar input,
+.ptBar select {
+  max-width: 100%;
+}
+.podTools {
+  border-top: 1px solid #e3e9f2;
+  margin-top: 10px;
+}
+.screen {
+  display: block;
+  width: 100%;
+  height: clamp(235px, 43vh, 600px);
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #101b2d;
+  color: #d0def4;
+  font:
+    13px/1.85 Consolas,
+    monospace;
+  border: none;
+  border-radius: 9px;
+  padding: 16px;
+  tab-size: 2;
+}
+.screen form {
+  display: flex;
+  flex-wrap: wrap;
+}
+.screen form input {
+  background: none;
+  color: white;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  outline: 0;
+  flex: 1;
+  min-width: 100px;
+}
+.screen span,
+.added {
+  color: #6fe8be;
+}
+.screen .WARN {
+  color: #ffce70;
+}
+.screen .ERROR,
+.screen .FATAL {
+  color: #ff8994;
+}
+.ptNote {
+  padding: 12px 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #52647e;
+}
+.ptBar button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.podActions {
+  display: flex;
+  gap: 4px;
+}
+.podActions button {
+  font-size: 12px;
+  color: #2464ef;
+}
+.ptBar label {
+  font-size: 13px;
+  color: #65748a;
+}
