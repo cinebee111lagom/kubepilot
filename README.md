@@ -1,16 +1,17 @@
 # KubePilot
 
-Kubernetes 运维平台，包含 React + Vite 前端与独立的 Go / client-go 后端原型。当前使用内存模拟数据，无需 kubeconfig。刷新浏览器会重置修改。趋势图为合成数据，刷新按钮更新模拟指标。扩缩容不会修复模拟故障。
+KubePilot 是一个 Kubernetes 运维平台，提供集群概览、工作负载管理、Pod 故障排查和 GitOps 发布演示。前端使用模拟数据，可独立运行。Go 后端可通过 kubeconfig 访问真实集群，目前尚未与前端联调。
 
-## 岗位调研
+## 技术栈
 
-选取国内三个岗位样本，结论用于项目选型，不代表招聘市场统计或职位仍在开放。
-
-| 岗位 | 关注能力 | 项目对应方向 |
+| 模块 | 技术 | 项目实践 |
 | --- | --- | --- |
-| [智元 云原生研发工程师](https://agirobot.jobs.feishu.cn/socialrecruitment/position/7620005366692825353/detail) | 混合云、集群管理、可观测性、Operator | 集群切换和事件诊断 |
-| [卓识基金 Go 开发工程师](https://www.nowcoder.com/jobs/detail/461235) | Go 控制器、资源配额、调度和故障恢复 | Pod 调度失败排查与副本管理 |
-| [招商金科 云平台研发工程师](https://www.ruyuejian.com/job/ed37006a-0d81-4f03-8d1e-af4f2d199468) | 多集群、权限、发布回滚、稳定性 | 操作审计，后续增加授权和回滚 |
+| 后端 API | Go 1.25、net/http | 通过 HTTP 接口提供资源快照、容器日志和 Deployment 扩缩容 |
+| Kubernetes | client-go、Clientset | 查询节点、Pod、服务和事件，通过 Scale 子资源调整副本数并检查资源版本冲突 |
+| GitOps | client-go Dynamic Client、Argo CD Application | 后端读取应用同步状态、健康状态和资源清单，前端模拟版本对比、同步和回滚 |
+| 前端 | React 19、Vite、SVG | 实现资源列表、指标图表、资源拓扑和交互式 Pod 诊断工具 |
+| 配置编辑 | yaml、diff | 解析和格式化 Pod 清单，校验关键字段，逐行预览变更 |
+| 自动化测试 | Go testing、client-go fake、Playwright | 验证扩缩容参数与版本冲突，覆盖浏览器中的故障排查、发布回滚和 YAML 编辑流程 |
 
 ## 本地演示
 
